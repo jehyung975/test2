@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gildong Hong | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">Gildong Hong<span class="logo-dot">.</span></a>
+
+      <!-- Mobile hamburger button -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="section hero">
+      <img class="feather-photo" src="feather.png" alt="Feather photo" aria-hidden="true" />
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-greeting">Hello 👋</p>
+          <h1 class="hero-title">I'm <span class="highlight">Gildong Hong</span>.</h1>
+          <p class="hero-subtitle">
+            A <strong>Robotics Engineering</strong> student who solves problems and creates value.<br />
+            Passionate about frontend development and data analysis.
+          </p>
+          <div class="hero-tags">
+            <span class="tag">#Frontend</span>
+            <span class="tag">#ProblemSolving</span>
+            <span class="tag">#Collaboration</span>
+            <span class="tag">#GrowthMindset</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About<span class="title-dot">.</span></h2>
+        <p class="section-desc">Introduction & Education</p>
+
+        <div class="about-content">
+          <div class="about-intro">
+            <h3>Introduction</h3>
+            <p>
+              Hello! I'm Gildong Hong, a Robotics Engineering student who loves learning new
+              technologies, collaborating with others, and creating better results. I enjoy
+              breaking complex problems into simple steps and solving them efficiently.
+            </p>
+            <p>
+              Through various club activities and team projects, I've grown my collaboration and
+              communication skills, and I keep filling gaps through continuous learning.
+            </p>
+          </div>
+          <div class="about-edu">
+            <h3>Education</h3>
+            <ul class="edu-list">
+              <li>
+                <span class="edu-period">Mar 2021 — Present</span>
+                <span class="edu-name">Hankuk University, Robotics Engineering</span>
+                <span class="edu-detail">GPA 3.9 / 4.5 · Major GPA 4.1 / 4.5</span>
+              </li>
+              <li>
+                <span class="edu-period">Mar 2018 — Feb 2021</span>
+                <span class="edu-name">Seoul High School</span>
+                <span class="edu-detail">Graduated (Science Track)</span>
+              </li>
+            </ul>
+            <h3>Interests</h3>
+            <ul class="interest-list">
+              <li>Web Frontend Development</li>
+              <li>Data Analysis & Visualization</li>
+              <li>UI/UX Design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills<span class="title-dot">.</span></h2>
+        <p class="section-desc">Technical Skills & Core Competencies</p>
+
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>💻 Programming Languages</h3>
+            <div class="skill-item">
+              <span class="skill-name">JavaScript / TypeScript</span>
+              <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Python</span>
+              <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Java</span>
+              <div class="skill-bar"><div class="skill-fill" style="width: 70%"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3>🛠 Frameworks / Tools</h3>
+            <div class="skill-item">
+              <span class="skill-name">HTML / CSS</span>
+              <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">React</span>
+              <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Git / GitHub</span>
+              <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3>✨ Core Competencies (Soft Skills)</h3>
+            <ul class="soft-skills">
+              <li>Problem Solving — breaking complex problems into clear steps</li>
+              <li>Collaboration & Communication — team project leadership</li>
+              <li>Self-directed Learning — quickly mastering new technologies</li>
+              <li>Time Management — consistently meeting deadlines</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects<span class="title-dot">.</span></h2>
+        <p class="section-desc">Project Experience</p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-thumb">📊</div>
+            <div class="project-body">
+              <h3>Campus Notice Alert Web Service</h3>
+              <p>
+                A web service that gathers campus announcements in one place and sends
+                keyword-based alerts. I was responsible for the frontend and UI design.
+              </p>
+              <div class="project-tech">
+                <span>JavaScript</span><span>HTML/CSS</span><span>Git</span>
+              </div>
+              <a href="#" class="project-link">GitHub Repository →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">📈</div>
+            <div class="project-body">
+              <h3>Open Data Analysis Dashboard</h3>
+              <p>
+                A dashboard project that visualizes statistics using open data.
+                I handled data preprocessing and chart implementation.
+              </p>
+              <div class="project-tech">
+                <span>Python</span><span>Pandas</span><span>Chart.js</span>
+              </div>
+              <a href="#" class="project-link">GitHub Repository →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">📱</div>
+            <div class="project-body">
+              <h3>Study Matching Mobile Web</h3>
+              <p>
+                A study group community that matches students with similar interests.
+                I handled responsive UI implementation and deployment.
+              </p>
+              <div class="project-tech">
+                <span>React</span><span>CSS</span><span>GitHub Pages</span>
+              </div>
+              <a href="#" class="project-link">GitHub Repository →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Experience -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Experience<span class="title-dot">.</span></h2>
+        <p class="section-desc">Activities, Certifications & Awards</p>
+
+        <div class="exp-columns">
+          <div class="exp-block">
+            <h3>🏃 Activities</h3>
+            <ul class="exp-list">
+              <li>
+                <span class="exp-date">2024.07 ~ 2024.12</span>
+                <span class="exp-name">Vice President of CodeUp Coding Club</span>
+              </li>
+              <li>
+                <span class="exp-date">2024.03 ~ 2024.06</span>
+                <span class="exp-name">Campus Hackathon (Team Project Lead)</span>
+              </li>
+              <li>
+                <span class="exp-date">2023.09 ~ 2023.12</span>
+                <span class="exp-name">Mentor at IT Volunteer Club</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="exp-block">
+            <h3>📜 Certifications</h3>
+            <ul class="exp-list">
+              <li>
+                <span class="exp-date">2024.08</span>
+                <span class="exp-name">Engineer Information Processing (HRD Korea)</span>
+              </li>
+              <li>
+                <span class="exp-date">2023.11</span>
+                <span class="exp-name">SQL Developer (SQLD)</span>
+              </li>
+              <li>
+                <span class="exp-date">2023.05</span>
+                <span class="exp-name">Computer Proficiency Level 2</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="exp-block">
+            <h3>🏆 Awards</h3>
+            <ul class="exp-list">
+              <li>
+                <span class="exp-date">2024.06</span>
+                <span class="exp-name">Campus Hackathon Excellence Award</span>
+              </li>
+              <li>
+                <span class="exp-date">2023.12</span>
+                <span class="exp-name">Capstone Competition Encouragement Award</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact<span class="title-dot">.</span></h2>
+        <p class="section-desc">Email & GitHub</p>
+
+        <div class="contact-cards">
+          <a href="mailto:minjun@example.com" class="contact-card">
+            <span class="contact-icon">✉️</span>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">minjun@example.com</span>
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-icon">🐙</span>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/minjun-dev</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Gildong Hong. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll-revealed paper overlay -->
+  <div class="paper-overlay" id="paperOverlay" aria-hidden="true">
+    <div class="paper-inner">
+      <div class="paper-head">
+        <span class="paper-title">Continue the story</span>
+        <button class="paper-close" id="paperClose" aria-label="Close">✕</button>
+      </div>
+      <p class="paper-text">
+        I turn ideas into real products — from planning and design all the way to
+        development. Keep scrolling to explore my skills, projects, and experience.
+      </p>
+      <a href="#about" class="btn btn-primary paper-cta">Learn more about me</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
